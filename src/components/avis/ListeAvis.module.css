@@ -1,0 +1,58 @@
+.grille {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-16);
+}
+
+.carte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-18);
+  padding: var(--space-28);
+  border-radius: var(--arrondi-20);
+  background: var(--couleur-fond);
+}
+
+.citation {
+  font-size: var(--texte-17);
+  line-height: var(--interligne-texte);
+  color: var(--couleur-texte);
+}
+
+.legende {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-12);
+  margin-top: auto;
+  padding-top: var(--space-18);
+  border-top: var(--epaisseur-filet) solid var(--couleur-bordure);
+  font-size: var(--texte-14);
+  color: var(--couleur-texte-doux);
+}
+
+.auteur {
+  font-weight: var(--graisse-forte);
+  color: var(--couleur-titre);
+}
+
+@media (min-width: 640px) {
+  .grille {
+    gap: var(--space-20);
+  }
+
+  .carte {
+    padding: var(--space-32);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grille {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-24);
+  }
+
+  .carte {
+    padding: var(--space-36);
+  }
+}

@@ -1,0 +1,13 @@
+.roles {
+  margin-top: var(--space-40);
+}
+
+.noms {
+  color: var(--couleur-texte-doux);
+}
+
+@media (min-width: 1024px) {
+  .roles {
+    margin-top: var(--space-72);
+  }
+}

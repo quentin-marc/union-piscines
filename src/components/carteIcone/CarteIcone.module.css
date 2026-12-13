@@ -1,0 +1,52 @@
+.carte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  padding: var(--space-28);
+  border-radius: var(--arrondi-20);
+}
+
+.blanc {
+  background: var(--couleur-fond);
+}
+
+.gris {
+  background: var(--couleur-fond-gris);
+}
+
+.icone {
+  margin-bottom: var(--space-8);
+  color: var(--couleur-accent);
+}
+
+.titre {
+  font-family: var(--police-titre);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-22);
+  line-height: var(--interligne-carte);
+  color: var(--couleur-titre);
+}
+
+.texte {
+  font-size: var(--texte-16);
+  line-height: var(--interligne-texte);
+  color: var(--couleur-texte-doux);
+}
+
+/* Le lien se cale en bas de la carte, pour s'aligner d'une carte à l'autre. */
+.pied {
+  margin-top: auto;
+  padding-top: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .carte {
+    padding: var(--space-32);
+  }
+}
+
+@media (min-width: 1024px) {
+  .carte {
+    padding: var(--space-36);
+  }
+}

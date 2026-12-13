@@ -1,0 +1,21 @@
+.lien {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: auto;
+  height: var(--hauteur-logo-mobile);
+}
+
+@media (min-width: 640px) {
+  .logo {
+    height: var(--hauteur-logo-tablette);
+  }
+}
+
+@media (min-width: 1024px) {
+  .logo {
+    height: var(--hauteur-logo-pc);
+  }
+}

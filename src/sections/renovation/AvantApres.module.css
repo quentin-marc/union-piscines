@@ -1,0 +1,35 @@
+.grille {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-16);
+}
+
+.figure {
+  position: relative;
+}
+
+.etiquette {
+  position: absolute;
+  left: var(--space-16);
+  top: var(--space-16);
+  padding: var(--space-8) var(--space-14);
+  border-radius: var(--arrondi-pilule);
+  background: var(--couleur-fond);
+  color: var(--couleur-titre);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-14);
+  line-height: var(--interligne-compact);
+}
+
+@media (min-width: 640px) {
+  .grille {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-20);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grille {
+    gap: var(--space-24);
+  }
+}

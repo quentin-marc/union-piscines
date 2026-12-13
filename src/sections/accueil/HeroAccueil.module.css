@@ -1,0 +1,24 @@
+.pied {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-12) var(--space-32);
+  margin-top: var(--space-32);
+  padding-top: var(--space-24);
+  border-top: var(--epaisseur-filet) solid var(--blanc-16);
+}
+
+.garantie {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-10);
+  font-size: var(--texte-15);
+  color: var(--couleur-texte-sur-sombre-vif);
+}
+
+@media (min-width: 640px) {
+  .pied {
+    margin-top: var(--space-40);
+    padding-top: var(--space-28);
+  }
+}

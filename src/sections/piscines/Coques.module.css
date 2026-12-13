@@ -1,0 +1,14 @@
+.atout {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  margin-top: var(--space-28);
+  font-size: var(--texte-16);
+  font-weight: var(--graisse-forte);
+  color: var(--couleur-titre);
+}
+
+.icone {
+  flex-shrink: 0;
+  color: var(--couleur-accent);
+}

@@ -1,0 +1,264 @@
+/*
+ * Styles globaux d'Union Piscines Carcassonne.
+ * Les tokens ci-dessous reprennent la maquette « Refonte — Union Piscines Carcassonne »
+ * (Claude Design) : une base blanche et grise, le bleu piscine pour les actions, des bandes
+ * bleu nuit pour rythmer.
+ * Les modules CSS utilisent ces variables, jamais de valeurs en dur.
+ *
+ * Les espacements, arrondis et tailles de texte sont nommés d'après leur valeur en pixels
+ * (--space-24 = 24px) : la correspondance avec la maquette reste lisible.
+ *
+ * Points de rupture (les variables CSS ne sont pas utilisables dans les media queries) :
+ *   - tablette : min-width 640px
+ *   - PC       : min-width 1024px
+ */
+
+/*
+ * Polices hébergées sur le site (sous-ensemble latin de Google Fonts, licence SIL OFL) : la feuille
+ * de Google bloquerait l'affichage. Ce sont des polices variables : un fichier couvre toutes les
+ * graisses. index.html précharge les deux fichiers.
+ */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('/fonts/inter.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: Jost;
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('/fonts/jost.woff2') format('woff2');
+}
+
+:root {
+  /* Couleurs */
+  --couleur-accent: #006a96;
+  --couleur-sur-accent: #ffffff;
+  --couleur-titre: #111111;
+  --couleur-texte: #1d1d1f;
+  --couleur-texte-doux: #5c5c5c;
+  --couleur-fond: #ffffff;
+  --couleur-fond-gris: #f5f5f3;
+  --couleur-fond-sombre: #0d1b22;
+  --couleur-bordure: #e4e4e0;
+  --couleur-bordure-entete: #ececec;
+  --couleur-bordure-champ: #cfcfca;
+  --couleur-bordure-filtre: #c8c8c4;
+  --couleur-texte-sur-sombre: #b4c0c6;
+  --couleur-texte-hero: #dde5e8;
+  --couleur-texte-sur-sombre-vif: #c9d3d8;
+  --couleur-etoiles: #f2b600;
+  --couleur-erreur: #c62828;
+  --blanc-14: rgba(255, 255, 255, 0.14);
+  --blanc-16: rgba(255, 255, 255, 0.16);
+  --blanc-18: rgba(255, 255, 255, 0.18);
+  --blanc-45: rgba(255, 255, 255, 0.45);
+  --voile-accueil: linear-gradient(
+    90deg,
+    rgba(8, 20, 27, 0.86) 0%,
+    rgba(8, 20, 27, 0.6) 55%,
+    rgba(8, 20, 27, 0.3) 100%
+  );
+  --voile-page: linear-gradient(
+    90deg,
+    rgba(8, 20, 27, 0.85) 0%,
+    rgba(8, 20, 27, 0.55) 60%,
+    rgba(8, 20, 27, 0.3) 100%
+  );
+
+  /*
+   * Couleurs « de ton » : une section sombre les redéfinit, et tout ce qu'elle contient
+   * (titres, textes, filets, boutons à contour) passe en clair sans propriété supplémentaire.
+   */
+  --ton-titre: var(--couleur-titre);
+  --ton-texte: var(--couleur-texte-doux);
+  --ton-bordure: var(--couleur-bordure);
+  --ton-contour: var(--couleur-bordure-filtre);
+
+  /* Polices */
+  --police-titre: Jost, system-ui, sans-serif;
+  --police-texte: Inter, system-ui, sans-serif;
+  --graisse-normale: 400;
+  --graisse-moyenne: 500;
+  --graisse-forte: 600;
+
+  /* Tailles de texte */
+  --texte-13: 13px;
+  --texte-14: 14px;
+  --texte-15: 15px;
+  --texte-16: 16px;
+  --texte-17: 17px;
+  --texte-18: 18px;
+  --texte-20: 20px;
+  --texte-22: 22px;
+  --texte-30: 30px;
+  --texte-32: 32px;
+  --texte-36: 36px;
+  --texte-40: 40px;
+  --texte-42: 42px;
+  --texte-44: 44px;
+  --texte-48: 48px;
+  --texte-52: 52px;
+  --texte-56: 56px;
+  --texte-64: 64px;
+  --texte-80: 80px;
+
+  /* Interlignes et approches */
+  --interligne-serre: 1;
+  --interligne-hero: 1.04;
+  --interligne-titre: 1.06;
+  --interligne-carte: 1.2;
+  --interligne-compact: 1.5;
+  --interligne-liste: 1.55;
+  --interligne-texte: 1.6;
+  --interligne-confort: 1.65;
+  --interligne-pied: 1.7;
+  --approche-titre: -0.03em;
+  --approche-sous-titre: -0.02em;
+
+  /* Espacements */
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-18: 18px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-28: 28px;
+  --space-32: 32px;
+  --space-36: 36px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-56: 56px;
+  --space-64: 64px;
+  --space-72: 72px;
+  --space-80: 80px;
+  --space-88: 88px;
+  --space-96: 96px;
+  --space-104: 104px;
+  --space-112: 112px;
+  --space-120: 120px;
+  --space-128: 128px;
+  --space-136: 136px;
+
+  /* Arrondis */
+  --arrondi-12: 12px;
+  --arrondi-16: 16px;
+  --arrondi-20: 20px;
+  --arrondi-pilule: 999px;
+
+  /* Dimensions : mise en page */
+  --largeur-contenu: 1040px;
+  --largeur-titre-accueil: 860px;
+  --largeur-titre-page: 820px;
+  --largeur-titre: 760px;
+  --largeur-texte: 680px;
+  --largeur-texte-hero: 640px;
+  --hauteur-entete-mobile: 72px;
+  --hauteur-entete-tablette: 80px;
+  --hauteur-entete-pc: 88px;
+  --epaisseur-filet: 1px;
+  --epaisseur-contour: 1.5px;
+  --epaisseur-focus: 2px;
+  --epaisseur-trait: 2px;
+
+  /* Dimensions : éléments */
+  --cible-min: 44px;
+  --hauteur-bouton: 52px;
+  --hauteur-champ: 52px;
+  --hauteur-message: 140px;
+  --hauteur-logo-mobile: 44px;
+  --hauteur-logo-tablette: 50px;
+  --hauteur-logo-pc: 56px;
+  --hauteur-logo-pied: 64px;
+  --pastille-icone: 44px;
+  --bouton-menu: 48px;
+
+  /* Durées */
+  --duree-transition: 150ms;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: var(--police-texte);
+  font-size: var(--texte-16);
+  line-height: var(--interligne-texte);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Le menu mobile ouvert bloque le défilement de la page en dessous. */
+body.sans-defilement {
+  overflow: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+figure,
+blockquote {
+  margin: 0;
+}
+
+:focus-visible {
+  outline: var(--epaisseur-focus) solid var(--couleur-accent);
+  outline-offset: var(--space-2);
+}
+
+/* Texte réservé aux lecteurs d'écran. */
+.visuellement-masque {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

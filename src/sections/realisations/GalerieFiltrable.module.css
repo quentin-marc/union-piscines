@@ -1,0 +1,30 @@
+.filtres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-10);
+  margin-bottom: var(--space-40);
+}
+
+.filtre {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--cible-min);
+  padding: 0 var(--space-18);
+  border: var(--epaisseur-contour) solid var(--couleur-bordure-filtre);
+  border-radius: var(--arrondi-pilule);
+  background: transparent;
+  color: var(--couleur-titre);
+  font-size: var(--texte-15);
+  font-weight: var(--graisse-forte);
+  cursor: pointer;
+}
+
+.filtre:hover {
+  border-color: var(--couleur-accent);
+}
+
+.actif {
+  background: var(--couleur-accent);
+  border-color: var(--couleur-accent);
+  color: var(--couleur-sur-accent);
+}

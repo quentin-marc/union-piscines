@@ -1,0 +1,45 @@
+.titre {
+  max-width: var(--largeur-titre);
+  font-family: var(--police-titre);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-32);
+  line-height: var(--interligne-titre);
+  letter-spacing: var(--approche-sous-titre);
+  color: var(--ton-titre);
+}
+
+.entete p {
+  max-width: var(--largeur-texte);
+  margin-top: var(--space-16);
+  font-size: var(--texte-17);
+  line-height: var(--interligne-confort);
+  color: var(--ton-texte);
+}
+
+.titre + p {
+  margin-top: var(--space-24);
+}
+
+.espace {
+  margin-bottom: var(--space-40);
+}
+
+@media (min-width: 640px) {
+  .titre {
+    font-size: var(--texte-42);
+  }
+}
+
+@media (min-width: 1024px) {
+  .titre {
+    font-size: var(--texte-52);
+  }
+
+  .entete p {
+    font-size: var(--texte-18);
+  }
+
+  .espace {
+    margin-bottom: var(--space-56);
+  }
+}

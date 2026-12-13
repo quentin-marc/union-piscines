@@ -1,0 +1,53 @@
+.grille {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-28) var(--space-32);
+}
+
+/* La valeur s'affiche au-dessus du libellé, mais le libellé reste le terme (dt) de la liste. */
+.chiffre {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: var(--space-8);
+  padding-top: var(--space-24);
+  border-top: var(--epaisseur-filet) solid var(--blanc-18);
+}
+
+.valeur {
+  margin: 0;
+  font-family: var(--police-titre);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-44);
+  line-height: var(--interligne-serre);
+  letter-spacing: var(--approche-sous-titre);
+  color: var(--couleur-fond);
+}
+
+.libelle {
+  font-size: var(--texte-16);
+  line-height: var(--interligne-compact);
+  color: var(--couleur-texte-sur-sombre);
+}
+
+@media (min-width: 640px) {
+  .grille {
+    gap: var(--space-40) var(--space-36);
+  }
+
+  .valeur {
+    font-size: var(--texte-56);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grille {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-40);
+  }
+
+  .valeur {
+    font-size: var(--texte-64);
+  }
+}

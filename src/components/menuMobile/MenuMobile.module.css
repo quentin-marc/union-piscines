@@ -1,0 +1,79 @@
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  padding: 0 var(--space-24) var(--space-32);
+  background: var(--couleur-fond);
+  overflow-y: auto;
+}
+
+.haut {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--hauteur-entete-mobile);
+}
+
+.fermer {
+  width: var(--bouton-menu);
+  height: var(--bouton-menu);
+  border: 0;
+  border-radius: var(--arrondi-pilule);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--couleur-fond-gris);
+  color: var(--couleur-titre);
+  cursor: pointer;
+}
+
+.navigation {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--space-24) 0;
+}
+
+.liste {
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-4);
+  text-align: right;
+}
+
+.lien {
+  display: block;
+  padding: var(--space-8) 0;
+  color: var(--couleur-titre);
+  text-decoration: none;
+  font-family: var(--police-titre);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-32);
+  line-height: var(--interligne-carte);
+  letter-spacing: var(--approche-sous-titre);
+}
+
+.lien:hover,
+.actif {
+  color: var(--couleur-accent);
+}
+
+@media (min-width: 640px) {
+  .menu {
+    padding: 0 var(--space-48) var(--space-48);
+  }
+
+  .haut {
+    min-height: var(--hauteur-entete-tablette);
+  }
+
+  .lien {
+    font-size: var(--texte-40);
+  }
+}

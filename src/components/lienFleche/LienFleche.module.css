@@ -1,0 +1,14 @@
+.lien {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-6);
+  min-height: var(--cible-min);
+  color: var(--couleur-accent);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-15);
+  text-decoration: none;
+}
+
+.lien:hover {
+  text-decoration: underline;
+}

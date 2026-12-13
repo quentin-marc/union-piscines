@@ -1,0 +1,22 @@
+.bloc {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-40);
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .bloc {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .imageADroite .photo {
+    order: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .bloc {
+    gap: var(--space-72);
+  }
+}

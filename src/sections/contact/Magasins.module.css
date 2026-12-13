@@ -1,0 +1,76 @@
+.colonne {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+}
+
+.carte {
+  overflow: hidden;
+  border-radius: var(--arrondi-20);
+  background: var(--couleur-fond);
+}
+
+.facade {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.corps {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-6);
+  padding: var(--space-28);
+  font-size: var(--texte-16);
+  line-height: var(--interligne-compact);
+  color: var(--couleur-texte);
+}
+
+.nom {
+  margin-bottom: var(--space-6);
+  font-family: var(--police-titre);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-22);
+  color: var(--couleur-titre);
+}
+
+.telephone {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  min-height: var(--cible-min);
+  color: var(--couleur-titre);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-18);
+  text-decoration: none;
+}
+
+.telephone:hover,
+.email:hover {
+  text-decoration: underline;
+}
+
+.infos {
+  gap: var(--space-18);
+}
+
+.info {
+  display: flex;
+  gap: var(--space-14);
+}
+
+.icone {
+  flex-shrink: 0;
+  color: var(--couleur-accent);
+}
+
+.fort {
+  font-weight: var(--graisse-forte);
+  color: var(--couleur-titre);
+  text-decoration: none;
+}
+
+.email {
+  overflow-wrap: anywhere;
+}
