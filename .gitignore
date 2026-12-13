@@ -1,0 +1,13 @@
+# Dépendances et build
+node_modules
+dist
+*.tsbuildinfo
+
+# Secrets et configuration locale : jamais dans Git (voir CLAUDE.md, section Sécurité).
+# Seul le modèle « .env.example », sans valeur réelle, est versionné.
+.env
+.env.*
+!.env.example
+
+# Système
+.DS_Store

@@ -1,0 +1,15 @@
+# Fins de ligne : LF partout, y compris sur les postes Windows.
+# Prettier (pnpm format:check) exige LF.
+# Ce réglage du dépôt prime sur le core.autocrlf de chaque poste.
+* text=auto eol=lf
+
+# Fichiers binaires : jamais convertis.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.avif binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
