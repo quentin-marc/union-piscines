@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Union Piscines Carcassonne — Vente et construction de piscines depuis 1986</title>
+    <meta
+      name="description"
+      content="Union Piscines, piscinier à Carcassonne depuis 1986 : piscines coques et maçonnées, rénovation, entretien, spas, saunas et équipements dans nos deux magasins."
+    />
+    <!--
+      Précharge ce qui fait le premier écran, sans attendre le JavaScript : les deux polices et la
+      photo de l'accueil. imagesrcset doit rester identique à IMAGES.piscineJardin
+      (src/constants/images.ts), sinon la photo est téléchargée deux fois.
+    -->
+    <link rel="preload" href="/union-piscines/fonts/jost.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/union-piscines/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      as="image"
+      type="image/avif"
+      href="/union-piscines/images/piscine-jardin.avif"
+      imagesrcset="/union-piscines/images/piscine-jardin-720.avif 720w, /union-piscines/images/piscine-jardin.avif 1420w"
+      imagesizes="100vw"
+      fetchpriority="high"
+    />
+    <script type="module" crossorigin src="/union-piscines/assets/index-D8GaFxt5.js"></script>
+    <link rel="stylesheet" crossorigin href="/union-piscines/assets/index-BHMMDbH_.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
